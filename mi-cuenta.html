@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi cuenta · Talleres UTEQ</title>
+  <!-- Taller: todo el diseño de esta página va en css/cuenta.css -->
+  <link rel="stylesheet" href="css/cuenta.css">
+</head>
+<body>
+
+  <header>
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='40'%3E%3Crect width='120' height='40' rx='4' fill='%23e6be48'/%3E%3Ctext x='10' y='27' font-family='Arial' font-size='15' font-weight='bold' fill='%2312583b'%3ETalleres UTEQ%3C/text%3E%3C/svg%3E" alt="Talleres UTEQ" width="120" height="40">
+    <nav aria-label="Principal">
+      <ul>
+        <li><a href="index.html#catalogo">Catálogo</a></li>
+        <li><a href="index.html#inscripcion">Inscripción</a></li>
+        <li><a href="mi-cuenta.html" aria-current="page">Mi cuenta</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Mi cuenta</h1>
+
+    <section class="perfil" aria-label="Datos del estudiante">
+      <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Ccircle cx='48' cy='48' r='48' fill='%23cfe3d6'/%3E%3Ccircle cx='48' cy='38' r='16' fill='%2312583b'/%3E%3Cpath d='M18 82c6-16 18-22 30-22s24 6 30 22' fill='%2312583b'/%3E%3C/svg%3E" alt="" width="96" height="96" class="avatar">
+      <div>
+        <h2>Ana Torres</h2>
+        <p>Ingeniería de Software · Quinto nivel</p>
+        <p>ana.torres@uteq.edu.ec</p>
+      </div>
+    </section>
+
+    <section aria-label="Resumen">
+      <ul class="cifras">
+        <li><strong>3</strong> talleres inscritos</li>
+        <li><strong>1</strong> taller completado</li>
+        <li><strong>12</strong> horas de capacitación</li>
+      </ul>
+    </section>
+
+    <section id="mis-talleres">
+      <h2>Mis talleres</h2>
+      <div class="lista">
+        <article class="inscrito">
+          <h3>Introducción a Git</h3>
+          <p>Lunes 14 de diciembre · 14:00</p>
+          <p class="estado confirmado">Confirmado</p>
+          <a href="#">Ver detalles</a>
+        </article>
+        <article class="inscrito">
+          <h3>Maquetación con CSS</h3>
+          <p>Jueves 17 de diciembre · 16:00</p>
+          <p class="estado pendiente">Pendiente de pago</p>
+          <a href="#">Ver detalles</a>
+        </article>
+        <article class="inscrito">
+          <h3>Diseño de formularios</h3>
+          <p>Viernes 4 de diciembre · 10:00</p>
+          <p class="estado completado">Completado</p>
+          <a href="#">Descargar certificado</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="datos">
+      <h2>Actualizar mis datos</h2>
+      <form action="#" method="post">
+        <label for="telefono">Teléfono</label>
+        <input id="telefono" name="telefono" type="tel" autocomplete="tel">
+
+        <label for="paralelo">Paralelo</label>
+        <select id="paralelo" name="paralelo">
+          <option>A</option>
+          <option>B</option>
+          <option>C</option>
+        </select>
+
+        <label for="intereses">Temas que te interesan</label>
+        <textarea id="intereses" name="intereses" rows="3"></textarea>
+
+        <label class="check"><input type="checkbox" name="avisos" checked> Recibir avisos de nuevos talleres por correo</label>
+
+        <button type="submit">Guardar cambios</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p><a href="index.html">Volver al catálogo</a> · UTEQ · Aplicaciones Web</p>
+  </footer>
+
+</body>
+</html>
